@@ -1,0 +1,14 @@
+{
+  "name": "kit-claude",
+  "description": "Skills e ajudantes em português para começar bem no Claude Code",
+  "owner": {
+    "name": "Haljuna"
+  },
+  "plugins": [
+    {
+      "name": "kit",
+      "source": "./plugins/kit",
+      "description": "5 skills e 4 ajudantes baratos, em português"
+    }
+  ]
+}
